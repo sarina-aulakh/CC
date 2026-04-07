@@ -105,6 +105,4 @@ cc install your-username/your-repo
 - **fs-extra** — File system utilities
 - **chalk** + **ora** — Terminal UI
 
-## License
 
-MIT
