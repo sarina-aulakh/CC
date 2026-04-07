@@ -1,0 +1,410 @@
+[
+  {
+    "name": "agent-sdk-dev",
+    "description": "Claude Agent SDK Development Plugin",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": []
+  },
+  {
+    "name": "clangd-lsp",
+    "description": "C/C++ language server (clangd) for Claude Code, providing code intelligence, diagnostics, and formatting.",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": [
+      "clangd",
+      "lsp"
+    ]
+  },
+  {
+    "name": "claude-code-setup",
+    "description": "Analyze codebases and recommend tailored Claude Code automations such as hooks, skills, MCP servers, and subagents.",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": []
+  },
+  {
+    "name": "claude-md-management",
+    "description": "Tools to maintain and improve CLAUDE.md files - audit quality, capture session learnings, and keep project memory current.",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": []
+  },
+  {
+    "name": "code-review",
+    "description": "Automated code review for pull requests using multiple specialized agents with confidence-based scoring",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": []
+  },
+  {
+    "name": "code-simplifier",
+    "description": "Agent that simplifies and refines code for clarity, consistency, and maintainability while preserving functionality",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": []
+  },
+  {
+    "name": "commit-commands",
+    "description": "Streamline your git workflow with simple commands for committing, pushing, and creating pull requests",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": []
+  },
+  {
+    "name": "csharp-lsp",
+    "description": "C# language server for Claude Code, providing code intelligence and diagnostics.",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": [
+      "csharp",
+      "lsp"
+    ]
+  },
+  {
+    "name": "example-plugin",
+    "description": "A comprehensive example plugin demonstrating all Claude Code extension options including commands, agents, skills, hooks, and MCP servers",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": []
+  },
+  {
+    "name": "explanatory-output-style",
+    "description": "Adds educational insights about implementation choices and codebase patterns (mimics the deprecated Explanatory output style)",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": []
+  },
+  {
+    "name": "feature-dev",
+    "description": "Comprehensive feature development workflow with specialized agents for codebase exploration, architecture design, and quality review",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": []
+  },
+  {
+    "name": "frontend-design",
+    "description": "Frontend design skill for UI/UX implementation",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": []
+  },
+  {
+    "name": "gopls-lsp",
+    "description": "Go language server for Claude Code, providing code intelligence, refactoring, and analysis.",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": [
+      "gopls",
+      "lsp"
+    ]
+  },
+  {
+    "name": "hookify",
+    "description": "Easily create hooks to prevent unwanted behaviors by analyzing conversation patterns",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": []
+  },
+  {
+    "name": "jdtls-lsp",
+    "description": "Java language server (Eclipse JDT.LS) for Claude Code, providing code intelligence and refactoring.",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": [
+      "jdtls",
+      "lsp"
+    ]
+  },
+  {
+    "name": "kotlin-lsp",
+    "description": "Kotlin language server for Claude Code, providing code intelligence, refactoring, and analysis.",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": [
+      "kotlin",
+      "lsp"
+    ]
+  },
+  {
+    "name": "learning-output-style",
+    "description": "Interactive learning mode that requests meaningful code contributions at decision points (mimics the unshipped Learning output style)",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": []
+  },
+  {
+    "name": "lua-lsp",
+    "description": "Lua language server for Claude Code, providing code intelligence and diagnostics.",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": [
+      "lua",
+      "lsp"
+    ]
+  },
+  {
+    "name": "math-olympiad",
+    "description": "Solve competition math (IMO, Putnam, USAMO) with adversarial verification that catches what self-verification misses. Fresh-context verifiers attack proofs with specific failure patterns. Calibrated abstention over bluffing.",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": []
+  },
+  {
+    "name": "mcp-server-dev",
+    "description": "Skills for designing and building MCP servers that work seamlessly with Claude — guides you through deployment models (remote HTTP, MCPB, local), tool design patterns, auth, and interactive MCP apps.",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": []
+  },
+  {
+    "name": "php-lsp",
+    "description": "PHP language server (Intelephense) for Claude Code, providing code intelligence and diagnostics.",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": [
+      "php",
+      "lsp"
+    ]
+  },
+  {
+    "name": "playground",
+    "description": "Creates interactive HTML playgrounds — self-contained single-file explorers with visual controls, live preview, and prompt output with copy button",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": []
+  },
+  {
+    "name": "plugin-dev",
+    "description": "Plugin development toolkit with skills for creating agents, commands, hooks, MCP integrations, and comprehensive plugin structure guidance",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": []
+  },
+  {
+    "name": "pr-review-toolkit",
+    "description": "Comprehensive PR review agents specializing in comments, tests, error handling, type design, code quality, and code simplification",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": []
+  },
+  {
+    "name": "pyright-lsp",
+    "description": "Python language server (Pyright) for Claude Code, providing static type checking and code intelligence.",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": [
+      "pyright",
+      "lsp"
+    ]
+  },
+  {
+    "name": "ralph-loop",
+    "description": "Continuous self-referential AI loops for interactive iterative development, implementing the Ralph Wiggum technique. Run Claude in a while-true loop with the same prompt until task completion.",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": []
+  },
+  {
+    "name": "ruby-lsp",
+    "description": "Ruby language server for Claude Code, providing code intelligence and analysis.",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": [
+      "ruby",
+      "lsp"
+    ]
+  },
+  {
+    "name": "rust-analyzer-lsp",
+    "description": "Rust language server for Claude Code, providing code intelligence and analysis.",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": [
+      "rust",
+      "analyzer",
+      "lsp"
+    ]
+  },
+  {
+    "name": "security-guidance",
+    "description": "Security reminder hook that warns about potential security issues when editing files, including command injection, XSS, and unsafe code patterns",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": []
+  },
+  {
+    "name": "skill-creator",
+    "description": "Create new skills, improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, update or optimize an existing skill, run evals to test a skill, or benchmark skill performance with variance analysis.",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": []
+  },
+  {
+    "name": "swift-lsp",
+    "description": "Swift language server (SourceKit-LSP) for Claude Code, providing code intelligence for Swift projects.",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": [
+      "swift",
+      "lsp"
+    ]
+  },
+  {
+    "name": "typescript-lsp",
+    "description": "TypeScript/JavaScript language server for Claude Code, providing code intelligence features like go-to-definition, find ",
+    "author": "Anthropic",
+    "marketplace": "plugins",
+    "keywords": [
+      "typescript",
+      "lsp"
+    ]
+  },
+  {
+    "name": "asana",
+    "description": "Asana project management integration. Create and manage tasks, search projects, update assignments, track progress, and integrate your development workflow with Asana's work management platform.",
+    "author": "Asana",
+    "marketplace": "external_plugins",
+    "keywords": []
+  },
+  {
+    "name": "context7",
+    "description": "Upstash Context7 MCP server for up-to-date documentation lookup. Pull version-specific documentation and code examples directly from source repositories into your LLM context.",
+    "author": "Upstash",
+    "marketplace": "external_plugins",
+    "keywords": []
+  },
+  {
+    "name": "discord",
+    "description": "Discord channel for Claude Code — messaging bridge with built-in access control. Manage pairing, allowlists, and policy via /discord:access.",
+    "author": "Unknown",
+    "marketplace": "external_plugins",
+    "keywords": [
+      "discord",
+      "messaging",
+      "channel",
+      "mcp"
+    ]
+  },
+  {
+    "name": "fakechat",
+    "description": "Localhost iMessage-style web chat for Claude Code — test surface with file upload and edits. No tokens, no access control.",
+    "author": "Unknown",
+    "marketplace": "external_plugins",
+    "keywords": [
+      "fakechat",
+      "web",
+      "localhost",
+      "testing",
+      "channel",
+      "mcp"
+    ]
+  },
+  {
+    "name": "firebase",
+    "description": "Google Firebase MCP integration. Manage Firestore databases, authentication, cloud functions, hosting, and storage. Build and manage your Firebase backend directly from your development workflow.",
+    "author": "Google",
+    "marketplace": "external_plugins",
+    "keywords": []
+  },
+  {
+    "name": "github",
+    "description": "Official GitHub MCP server for repository management. Create issues, manage pull requests, review code, search repositories, and interact with GitHub's full API directly from Claude Code.",
+    "author": "GitHub",
+    "marketplace": "external_plugins",
+    "keywords": []
+  },
+  {
+    "name": "gitlab",
+    "description": "GitLab DevOps platform integration. Manage repositories, merge requests, CI/CD pipelines, issues, and wikis. Full access to GitLab's comprehensive DevOps lifecycle tools.",
+    "author": "GitLab",
+    "marketplace": "external_plugins",
+    "keywords": []
+  },
+  {
+    "name": "greptile",
+    "description": "AI code review agent for GitHub and GitLab. View and resolve Greptile's PR review comments directly from Claude Code.",
+    "author": "Greptile",
+    "marketplace": "external_plugins",
+    "keywords": [
+      "code-review",
+      "pull-requests",
+      "github",
+      "gitlab",
+      "ai"
+    ]
+  },
+  {
+    "name": "imessage",
+    "description": "iMessage channel for Claude Code — reads chat.db directly, sends via AppleScript. Built-in access control; manage pairing, allowlists, and policy via /imessage:access.",
+    "author": "Unknown",
+    "marketplace": "external_plugins",
+    "keywords": [
+      "imessage",
+      "messaging",
+      "channel",
+      "mcp"
+    ]
+  },
+  {
+    "name": "laravel-boost",
+    "description": "Laravel development toolkit MCP server. Provides intelligent assistance for Laravel applications including Artisan commands, Eloquent queries, routing, migrations, and framework-specific code generation.",
+    "author": "Laravel",
+    "marketplace": "external_plugins",
+    "keywords": []
+  },
+  {
+    "name": "linear",
+    "description": "Linear issue tracking integration. Create issues, manage projects, update statuses, search across workspaces, and streamline your software development workflow with Linear's modern issue tracker.",
+    "author": "Linear",
+    "marketplace": "external_plugins",
+    "keywords": []
+  },
+  {
+    "name": "playwright",
+    "description": "Browser automation and end-to-end testing MCP server by Microsoft. Enables Claude to interact with web pages, take screenshots, fill forms, click elements, and perform automated browser testing workflows.",
+    "author": "Microsoft",
+    "marketplace": "external_plugins",
+    "keywords": []
+  },
+  {
+    "name": "serena",
+    "description": "Semantic code analysis MCP server providing intelligent code understanding, refactoring suggestions, and codebase navigation through language server protocol integration.",
+    "author": "Oraios",
+    "marketplace": "external_plugins",
+    "keywords": []
+  },
+  {
+    "name": "slack",
+    "description": "Slack workspace integration. Search messages, access channels, read threads, and stay connected with your team's communications while coding. Find relevant discussions and context quickly.",
+    "author": "Slack",
+    "marketplace": "external_plugins",
+    "keywords": []
+  },
+  {
+    "name": "supabase",
+    "description": "Supabase MCP integration for database operations, authentication, storage, and real-time subscriptions. Manage your Supabase projects, run SQL queries, and interact with your backend directly.",
+    "author": "Supabase",
+    "marketplace": "external_plugins",
+    "keywords": []
+  },
+  {
+    "name": "telegram",
+    "description": "Telegram channel for Claude Code — messaging bridge with built-in access control. Manage pairing, allowlists, and policy via /telegram:access.",
+    "author": "Unknown",
+    "marketplace": "external_plugins",
+    "keywords": [
+      "telegram",
+      "messaging",
+      "channel",
+      "mcp"
+    ]
+  },
+  {
+    "name": "terraform",
+    "description": "The Terraform MCP Server provides seamless integration with Terraform ecosystem, enabling advanced automation and interaction capabilities for Infrastructure as Code (IaC) development.",
+    "author": "HashiCorp",
+    "marketplace": "external_plugins",
+    "keywords": []
+  }
+]

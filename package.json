@@ -1,0 +1,31 @@
+{
+  "name": "cc-plugin-manager",
+  "version": "0.1.0",
+  "description": "Claude Code plugin manager CLI",
+  "type": "module",
+  "bin": {
+    "cc": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "scripts": {
+    "prebuild": "tsx scripts/build-catalog.ts",
+    "build": "tsc && cp src/catalog.json dist/catalog.json",
+    "dev": "tsx src/index.ts",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0",
+    "ora": "^8.0.1",
+    "simple-git": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
